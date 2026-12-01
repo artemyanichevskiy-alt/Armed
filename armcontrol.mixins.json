@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.armcontrol.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["PlayerModelMixin", "HeldItemRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
